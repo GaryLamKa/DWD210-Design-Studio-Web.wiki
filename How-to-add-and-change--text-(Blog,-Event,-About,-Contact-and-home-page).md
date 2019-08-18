@@ -21,3 +21,9 @@ Click to the **Post** tab in the menu. Add a new blog post by clicking **Add New
 **Contact**
 
 Click to the **Page** tab in the menu. Click on the **Contact - Elementor**, then click **Edit with Elementor**. Then double click on the area/text you want to change. Change the text. Then click **Update** on the bottom left blue button. To close/exit the page, click the menu bar (three lines icon), then click **EXIT TO DASHBOARD**. 
+
+***
+
+**About**
+
+Click to the **Page** tab in the menu. Click on the **Mission - Elementor**, then click **Edit with Elementor**. Then double click on the area/text you want to change. Change the text. Then click **Update** on the bottom left blue button. To close/exit the page, click the menu bar (three lines icon), then click **EXIT TO DASHBOARD**.
