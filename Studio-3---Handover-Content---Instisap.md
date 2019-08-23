@@ -83,6 +83,19 @@ Aspiring professionals who may be in the start/early stages of their career; pos
 
 ***
 
+SWOT Analysis 
+
+Strengths: David is a teacher and got a good amount of connection for promo his website and book, which will really help for the beginning for correct data, of how people respond to the website
+
+Weaknesses: Although the website will add up with more information and product later on, but its hard to get new customers to visit the site if they didn't know about who is David in this state. 
+
+Opportunities: It promising that David got more and more event coming up soon, and that will help the website to stand up more compare to another similar website that also selling books. 
+
+Threats: People are more comfortable to buy their books in a bigger website company alike Amazon or another book store that included more review and related book products. There are many other similar websites. Need more information to show the customers the trust of our website, there are many scam website nowadays that claim to be selling one or two items and mainly trying to steal people credit card numbers. 
+
+***
+
+
 **Information Architecture per page**
 
 Home Page/ Front Page
