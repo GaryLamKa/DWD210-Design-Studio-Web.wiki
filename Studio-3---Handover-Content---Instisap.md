@@ -11,6 +11,16 @@ SEO: Self, learning, coaching, mentor,
 
 ***
 
+**Competitors**
+https://www.tonyrobbins.com/
+https://jamesaltucher.com/blog/3-habits-transform-life/
+https://johnassaraf.com/how-affirmations-can-transform-your-life/
+https://tinybuddha.com/blog/6-powerful-questions-that-will-change-your-life-forever/
+https://www.learnmindpower.com/article/law-constant-change/
+
+***
+
+
 **Persona**
 
 Jenny
